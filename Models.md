@@ -50,7 +50,7 @@ label_map = {
 
 ### Resultados de rendimiento
 
-![performance_test](../img/models/performance_test.png)
+![performance_test](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/models/performance_test.png?raw=true)
 
 #### Evolución del Entrenamiento
 
