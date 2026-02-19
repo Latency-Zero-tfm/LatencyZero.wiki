@@ -6,9 +6,7 @@ La plataforma integra un agente inteligente junto con diversas herramientas inte
 
 **TFM del Máster de FP en Inteligencia Artificial y Big Data - CPIFP Alan Turing**
 
-## 👤 Créditos
-
-### 👨‍💻 Autores del proyecto
+## 👨‍💻 Autores del proyecto
 
 * [Alejandro Barrionuevo Rosado](https://github.com/Alejandro-BR)
 * [Alvaro López Guerrero](https://github.com/Alvalogue72)
@@ -22,7 +20,7 @@ Máster de FP en Inteligencia Artifical y Big Data - CPIFP Alan Turing
 
 <img src="https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/alan_turing.png?raw=true" width="150"/>
 
-### 📄 Licencia
+## 📄 Licencia
 
 ![License](https://img.shields.io/badge/license-LatencyZero%20Custom-blue)
 
