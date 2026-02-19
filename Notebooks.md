@@ -37,4 +37,4 @@ Estos notebooks realizan la extracción de datos desde distintas fuentes web de 
 
 ## 🐍 Versión de Python
 
-El proyecto HardVisionAI utiliza Python 3.12 para todo el código.
+El proyecto utiliza Python 3.12 para todo el código.
