@@ -10,7 +10,7 @@ Las fuentes de información incluyeron sitios web especializados en componentes 
 
 Estos portales proporcionan información detallada sobre marcas, modelos y especificaciones técnicas, lo que permitió construir un dataset representativo y de calidad para el entrenamiento del modelo.
 
-![dataset](/img/dataset_components_03.png)
+![dataset](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/dataset_components_03.png?raw=true)
 
 Además, se incluyen requisitos de hardware para videojuegos obtenidos mediante **web scraping** de [Steam](https://store.steampowered.com/?l=spanish). Estos datos permiten que el agente disponga de información local sobre requisitos mínimos y recomendados en caso de que el usuario consulte sobre compatibilidad con videojuegos.
 
