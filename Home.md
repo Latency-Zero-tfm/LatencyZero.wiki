@@ -8,6 +8,16 @@ La plataforma integra un agente inteligente junto con diversas herramientas inte
 
 **TFM del Máster de FP en Inteligencia Artificial y Big Data - CPIFP Alan Turing**
 
+## Justificación del proyecto
+
+En la actualidad, un ordenador de sobremesa es una herramienta imprescindible para muchas personas, tanto en el ámbito profesional y académico como en el entretenimiento. Sin embargo, aunque muchas personas necesitan un equipo adaptado a sus necesidades, no todas cuentan con los conocimientos técnicos necesarios para elegir los componentes adecuados, verificar su compatibilidad o realizar modificaciones con seguridad.
+
+Por ello, disponer de una herramienta que asesore al usuario, le acompañe durante el proceso, resuelva sus dudas y ofrezca utilidades prácticas relacionadas con la selección y configuración de componentes resulta fundamental. Una plataforma de este tipo no solo facilita la toma de decisiones, sino que también reduce errores y evita gastos innecesarios.
+
+Además, no está pensada únicamente para principiantes. Incluso quienes ya poseen conocimientos en el área pueden beneficiarse de una herramienta que centralice información, agilice consultas y ofrezca apoyo técnico de forma rápida y accesible.
+
+En este contexto, una solución como LatencyZero aporta valor al democratizar el acceso al conocimiento tecnológico y simplificar un proceso que, de otro modo, puede resultar complejo e intimidante.
+
 ## 👨‍💻 Autores del proyecto
 
 * [Alejandro Barrionuevo Rosado](https://github.com/Alejandro-BR)
