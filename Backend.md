@@ -8,7 +8,7 @@ El backend esta desplegado en una instancia **EC2 de AWS**, utilizando una **RDS
 
 Por lo que solo estara temporalmente disponible para pruebas, ya que el coste de mantener la instancia es elevado. Y debido  a la naturaleza del proyecto, no se puede garantizar su disponibilidad a largo plazo.
 
-Para mas información sobre el despliegue, puedes consultar la sección de [Despliegue](deployment.md#despliegue).
+Para mas información sobre el despliegue, puedes consultar la sección de [Despliegue](deployment#despliegue).
 
 ![Python Version](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)
 ![FastAPI Version](https://img.shields.io/badge/fastapi-0.133.0-green?logo=fastapi&logoColor=white)
