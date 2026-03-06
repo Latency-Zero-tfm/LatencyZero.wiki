@@ -24,7 +24,7 @@ Puedes acceder a la presentación completa aquí:
 
 [![Ver presentación](https://img.shields.io/badge/Ver%20Presentación-Canva-00C4CC?logo=canva&logoColor=white)](https://www.canva.com/design/DAHDGWDavmY/DADrNn2dg2WkCqi5nrw9NA/edit?utm_content=DAHDGWDavmY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-## Justificación del proyecto
+## 🎯 Justificación del proyecto
 
 En la actualidad, un ordenador de sobremesa es una herramienta imprescindible para muchas personas, tanto en el ámbito profesional y académico como en el entretenimiento. Sin embargo, aunque muchas personas necesitan un equipo adaptado a sus necesidades, no todas cuentan con los conocimientos técnicos necesarios para elegir los componentes adecuados, verificar su compatibilidad o realizar modificaciones con seguridad.
 
@@ -34,7 +34,7 @@ Además, no está pensada únicamente para principiantes. Incluso quienes ya pos
 
 En este contexto, una solución como LatencyZero aporta valor al democratizar el acceso al conocimiento tecnológico y simplificar un proceso que, de otro modo, puede resultar complejo e intimidante.
 
-## Conclusiones
+## ⭐ Conclusiones
 
 Este proyecto es el resultado de mucho esfuerzo y trabajo por parte del equipo de LatencyZero. Hemos creado una plataforma que realmente ayuda a los usuarios que quieren montar un PC, comprobar la compatibilidad de su equipo con juegos o recibir recomendaciones para mejorarlo en caso de que no cumpla con los requisitos.
 
