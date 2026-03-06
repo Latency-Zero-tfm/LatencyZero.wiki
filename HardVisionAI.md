@@ -27,7 +27,7 @@ Para clasificar componentes desde una imagen, hemos desarrollado una tubería (p
 
 4. **Resultado (Clasificación + OCR):** El resultado final combina la etiqueta de clasificación principal generada por el modelo Keras, junto con todos los metadatos de texto extraídos por el OCR, devolviendo una estructura rica en datos (*ComponentDTO*) que se puede utilizar tanto en la interfaz del usuario como para dar contexto directo al Agente de IA.
 
-**Para mas información sobre los modelos puede consultar [aquí](/Models.md).**
+**Para mas información sobre los modelos puede consultar [aquí](Models.md).**
 
 ## 🎬 Demo
 
