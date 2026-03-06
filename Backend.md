@@ -22,5 +22,3 @@ El backend utiliza **PostgreSQL** para almacenar datos estructurados relacionado
 Además, se emplea **SQLite** para el servidor en modo local, facilitando el desarrollo y pruebas sin necesidad de configurar una base de datos externa.
 
 ![Base de Datos](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/backend/db/latencyzero_dark.png?raw=true)
-
-## 
