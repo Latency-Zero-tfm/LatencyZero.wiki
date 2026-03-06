@@ -20,9 +20,15 @@ En este contexto, una solución como LatencyZero aporta valor al democratizar el
 
 ## Conclusiones
 
-<!-- Conclusiones. Se expondrán las conclusiones que se han obtenido en la realización del TFM. -->
+Este proyecto es el resultado de mucho esfuerzo y trabajo por parte del equipo de LatencyZero. Hemos creado una plataforma que realmente ayuda a los usuarios que quieren montar un PC, comprobar la compatibilidad de su equipo con juegos o recibir recomendaciones para mejorarlo en caso de que no cumpla con los requisitos.
 
-Aqui tengo que poner las conclusiones
+Durante el desarrollo, tuvimos varias dificultades especialmente en el despliegue. Intentamos utilizar distintos hosts gratuitos, como Render, pero nos encontramos con que cada vez que se utilizaba un modelo de inteligencia artificial, el servidor colapsaba por falta de recursos. Por eso, aunque la web con la API REST funcionaba perfectamente, cualquier interacción con los modelos provocaba errores. Finalmente, tuvimos que optar por AWS, aunque solo fuera temporal durante la presentación.
+
+En el futuro, nos gustaría poder desplegar la plataforma de forma permanente y gratuita, y además implementar algunas mejoras que se quedaron pendientes por falta de tiempo.
+
+A lo largo del proyecto, hemos aprendido muchísimo, sobre todo en cómo llevar modelos y agentes de inteligencia artificial a un entorno real, integrándolos en una aplicación web funcional. 
+
+En general, ha sido un proyecto que nos ha gustado mucho y esperamos que a los demás también les resulte interesante y útil.
 
 ## 👨‍💻 Autores del proyecto
 
