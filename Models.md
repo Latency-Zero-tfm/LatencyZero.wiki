@@ -134,3 +134,29 @@ En el contexto del proyecto, este modelo puede utilizarse para interpretar **opi
 * Modelo en Hugging Face:
   [https://huggingface.co/lxyuan/distilbert-base-multilingual-cased-sentiments-student](https://huggingface.co/lxyuan/distilbert-base-multilingual-cased-sentiments-student)
 
+## 🧠 Modelo de Embeddings
+
+Modelo utilizado:
+**BAAI BGE-M3** – `BAAI/bge-m3`
+
+BGE-M3 es un modelo avanzado de **embeddings multilingües** desarrollado por el **Beijing Academy of Artificial Intelligence (BAAI)**. Está diseñado para transformar texto en **vectores numéricos de alta dimensión**, permitiendo realizar búsquedas semánticas eficientes mediante similitud vectorial.
+
+En este proyecto, el modelo se utiliza para convertir el texto generado por el usuario o extraído por **HardVisionAI** en representaciones vectoriales que se almacenan y consultan en una **base de datos vectorial (Zilliz Cloud / Milvus)**.
+
+Esto permite implementar una arquitectura **RAG (*Retrieval-Augmented Generation*)**, donde el sistema recupera información relevante de la base de conocimientos antes de generar la respuesta final.
+
+### Características principales
+
+* **Embeddings multilingües** con alto rendimiento.
+* Diseñado para **búsqueda semántica, recuperación de información y RAG**.
+* Compatible con **bases de datos vectoriales** como Milvus.
+* Capacidad para manejar **consultas largas y documentos extensos**.
+
+🔗 Documentación y modelo:
+
+* Modelo en Hugging Face:
+  [https://huggingface.co/BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+
+* Repositorio oficial:
+  [https://github.com/FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding)
+
