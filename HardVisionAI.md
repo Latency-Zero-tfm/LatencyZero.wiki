@@ -4,7 +4,7 @@
 
 Dentro de LatencyZero, HardVisionAI cumple una función dual: por un lado, asiste y alimenta de información técnica al Agente Inteligente, y por otro, ofrece funcionalidades integradas directamente en la interfaz de la aplicación para el análisis de componentes por parte del usuario.
 
-![HardVisionAI]()
+![HardVisionAI](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/hardvisionai-demo.png?raw=true)
 
 Originalmente, el modelo y su correspondiente demostración fueron conceptualizados y desarrollados en un repositorio paralelo de fase temprana. Con el objetivo de facilitar su prueba por parte de cualquier persona, hemos desplegado una versión interactiva mediante **Streamlit**, la cual permite visualizar y entender el potencial de HardVisionAI de forma clara e intuitiva. Es una versión no definitiva, pero que muestra el potencial del modelo y su utilidad para el proyecto.
 
