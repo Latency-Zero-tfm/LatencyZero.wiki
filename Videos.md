@@ -1,5 +1,11 @@
 # 🎬 Videos del proyecto
 
+| Proyecto | Descripción | Video |
+|----------|-------------|-------|
+| **LatencyZero (TFM)** | Presentación completa del proyecto LatencyZero | [![Ver video](https://img.shields.io/badge/YouTube-Ver%20demo-red?logo=youtube)](https://youtu.be/C1xbr_65SfM) |
+| **HardVisionAI Demo** | Demo HardVisionAI en Streamlit | [![Ver video](https://img.shields.io/badge/YouTube-Ver%20demo-red?logo=youtube)](https://youtu.be/C1xbr_65SfM) |
+
+
 ## 🏠 Home y HardVisionAI
 Interfaz principal de la aplicación junto con la funcionalidad de análisis de componentes mediante HardVisionAI.
 
