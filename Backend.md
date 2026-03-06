@@ -1,3 +1,5 @@
+![](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/LatencyZero.png?raw=true)
+
 # 🌐 LatencyZero Server
 
 Backend desarrollado en **FastAPI** para exponer servicios de Machine Learning, agentes basados en LLM y otras funcionalidades del ecosistema LatencyZero.

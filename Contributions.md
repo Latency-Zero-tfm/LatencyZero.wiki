@@ -1,3 +1,5 @@
+![](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/LatencyZero.png?raw=true)
+
 # Reparto del Trabajo y Porcentaje de Contribución
 
 En este documento se detalla el porcentaje de participación de cada integrante en el desarrollo del proyecto.

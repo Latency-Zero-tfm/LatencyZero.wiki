@@ -1,12 +1,12 @@
-# Despliegue
+# ⚙️ Despliegue
 
-## Front
+## 🖥️ Front
 
 El frontend se ha desplegado en Vercel, que se encarga de la construcción y el hosting de la aplicación Angular.
 
 https://latencyzero.vercel.app/
 
-## Back
+## 📦 Back
 
 El backend se ha desplegado en una instancia EC2 de AWS, utilizando una base de datos RDS con PostgreSQL. El backend se ejecuta con Uvicorn y está configurado para reiniciarse automáticamente en caso de fallos. Nginx se utiliza como proxy inverso para manejar las solicitudes HTTP y HTTPS.
 

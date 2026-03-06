@@ -1,3 +1,5 @@
+![](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/LatencyZero.png?raw=true)
+
 # 👤 Análisis de Sentimiento
 
 Para analizar las reviews de usuarios utilizamos un modelo de **análisis de sentimiento** basado en **DistilBERT Multilingual Sentiment Student**. Este modelo es una versión optimizada de BERT, diseñada para realizar tareas de procesamiento de lenguaje natural (NLP) de forma eficiente.

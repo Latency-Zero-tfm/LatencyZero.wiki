@@ -1,3 +1,5 @@
+![](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/LatencyZero.png?raw=true)
+
 # 🎬 Videos del proyecto
 
 | Proyecto | Descripción | Video |

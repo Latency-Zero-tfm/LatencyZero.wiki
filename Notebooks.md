@@ -1,3 +1,5 @@
+![](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/LatencyZero.png?raw=true)
+
 # 📚 Documentación de los cuadernos Jupyter
 
 Este repositorio actúa como el laboratorio de ciencia de datos, estructuración e investigación detrás de **LatencyZero**. Alberga todos los *Cuadernos de Jupyter* (Jupyter Notebooks) iterados y diseñados por nuestro equipo a lo largo del ciclo de vida del proyecto.

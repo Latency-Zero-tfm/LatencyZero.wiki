@@ -1,3 +1,5 @@
+![](https://github.com/Latency-Zero-tfm/LatencyZero/blob/main/img/LatencyZero.png?raw=true)
+
 # 🤖 Agente de IA
 
 El componente central de inteligencia de **LatencyZero** está impulsado por un agente de IA que combina múltiples tecnologías para ofrecer una asistencia altamente contextualizada y precisa. El siguiente esquema ilustra su proceso en segundo plano:
