@@ -2,9 +2,9 @@
 
 # LatencyZero
 
-LatencyZero es una plataforma web diseñada para facilitar el acceso al conocimiento tecnológico relacionado con el montaje, configuración y compatibilidad de componentes informáticos. Su objetivo principal es permitir que cualquier usuario, independientemente de su nivel de experiencia, pueda aprender, tomar decisiones informadas y construir o mejorar su equipo de manera sencilla y segura.
+**LatencyZero** es una plataforma web innovadora y robusta diseñada para facilitar el acceso al conocimiento tecnológico relacionado con el montaje, la configuración y la compatibilidad de componentes informáticos. Su principal propósito es proporcionar las herramientas necesarias para que cualquier usuario desde principiantes hasta entusiastas experimentados pueda aprender, tomar decisiones fundamentadas y construir o mejorar su equipo informático de una manera sencilla, intuitiva y segura.
 
-La plataforma integra un agente inteligente junto con diversas herramientas interactivas que guían al usuario paso a paso en el proceso de selección, comparación y compatibilidad de componentes.
+Nuestra plataforma integra un potente **agente inteligente** alimentado por Inteligencia Artificial, que trabaja en conjunto con diversas herramientas interactivas y modelos de visión artificial, diseñadas para guiar al usuario en cada etapa del proceso de selección, análisis de compatibilidad y comparación de componentes hardware.
 
 **TFM del Máster de FP en Inteligencia Artificial y Big Data - CPIFP Alan Turing**
 
