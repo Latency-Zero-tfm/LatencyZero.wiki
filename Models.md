@@ -106,3 +106,31 @@ En este proyecto se utilizó para determinar si la imagen enviada por el usuario
 * Paper original: [https://arxiv.org/abs/2103.00020](https://arxiv.org/abs/2103.00020)
 * Repositorio oficial: [https://github.com/openai/CLIP](https://github.com/openai/CLIP)
 * Modelo en Hugging Face: [https://huggingface.co/openai/clip-vit-base-patch32](https://huggingface.co/openai/clip-vit-base-patch32)
+
+## 💬 Modelo de Análisis de Sentimiento
+
+Modelo utilizado:
+**DistilBERT Multilingual Sentiment Student** – `lxyuan/distilbert-base-multilingual-cased-sentiments-student`
+
+Este modelo está basado en **DistilBERT**, una versión optimizada y más ligera de **BERT**, diseñada para realizar tareas de **procesamiento de lenguaje natural (NLP)** de forma eficiente.
+
+El modelo ha sido entrenado para **clasificación de sentimiento multilingüe**, permitiendo analizar textos en múltiples idiomas y determinar si su contenido expresa una opinión **positiva, neutral o negativa**.
+
+En el contexto del proyecto, este modelo puede utilizarse para interpretar **opiniones de usuarios, comentarios o descripciones**, proporcionando al sistema una comprensión básica del tono o la intención del texto.
+
+### Características principales
+
+* Basado en **DistilBERT**, una arquitectura Transformer eficiente.
+* Soporte para **múltiples idiomas**.
+* Clasificación de sentimiento en **3 categorías**:
+
+  * Positive
+  * Neutral
+  * Negative
+* Optimizado para **inferencias rápidas** en aplicaciones reales.
+
+🔗 Documentación y modelo:
+
+* Modelo en Hugging Face:
+  [https://huggingface.co/lxyuan/distilbert-base-multilingual-cased-sentiments-student](https://huggingface.co/lxyuan/distilbert-base-multilingual-cased-sentiments-student)
+
