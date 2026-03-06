@@ -1,4 +1,4 @@
-# HardVisionAI
+# 👁️‍🗨️ HardVisionAI
 
 **HardVisionAI** es un modelo avanzado de visión artificial que ha sido entrenado y optimizado en nuestro ecosistema para identificar, clasificar y extraer información automáticamente de diversos componentes de ordenador mediante el análisis de imágenes. Es capaz de deducir datos técnicos cruciales como la marca, el modelo y sus especificaciones clave.
 
@@ -13,7 +13,7 @@ Originalmente, el modelo y su correspondiente demostración fueron conceptualiza
 ![Python Version](https://img.shields.io/badge/python-3.12-blue?logo=python\&logoColor=white)
 
 
-## Explicación Paso a Paso del Flujo de HardVisionAI:
+## 📄 Explicación Paso a Paso del Flujo de HardVisionAI:
 
 ![HardVisionAI](https://github.com/Latency-Zero-tfm/LatencyZero/raw/main/img/hardvisionai.png)
 
