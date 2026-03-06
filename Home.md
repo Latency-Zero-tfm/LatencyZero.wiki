@@ -18,6 +18,12 @@ Además, no está pensada únicamente para principiantes. Incluso quienes ya pos
 
 En este contexto, una solución como LatencyZero aporta valor al democratizar el acceso al conocimiento tecnológico y simplificar un proceso que, de otro modo, puede resultar complejo e intimidante.
 
+## Conclusiones
+
+<!-- Conclusiones. Se expondrán las conclusiones que se han obtenido en la realización del TFM. -->
+
+Aqui tengo que poner las conclusiones
+
 ## 👨‍💻 Autores del proyecto
 
 * [Alejandro Barrionuevo Rosado](https://github.com/Alejandro-BR)
