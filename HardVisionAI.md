@@ -13,11 +13,11 @@ Originalmente, el modelo y su correspondiente demostración fueron conceptualiza
 ![Python Version](https://img.shields.io/badge/python-3.12-blue?logo=python\&logoColor=white)
 
 
-Para clasificar componentes desde una imagen, hemos desarrollado una tubería (pipeline) de procesamiento con las siguientes etapas:
-
 ## Explicación Paso a Paso del Flujo de HardVisionAI:
 
 ![HardVisionAI](https://github.com/Latency-Zero-tfm/LatencyZero/raw/main/img/hardvisionai.png)
+
+Para clasificar componentes desde una imagen, hemos desarrollado una tubería (pipeline) de procesamiento con las siguientes etapas:
 
 1. **Filtro de Relevancia (openai/clip-vit-base-patch32):** El primer paso es determinar: *¿Es esta imagen realmente un componente de hardware?* Para evitar que el sistema procese imágenes irrelevantes (ej. mascotas, comida), el modelo preentrenado CLIP de OpenAI evalúa la imagen y descarta las que no encajen con las categorías predefinidas de componentes o que contengan ruido.
 
