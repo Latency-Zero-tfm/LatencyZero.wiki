@@ -4,7 +4,7 @@
 
 | Proyecto | Descripción | Video |
 |----------|-------------|-------|
-| **LatencyZero (TFM)** | Presentación completa del proyecto LatencyZero | [![Ver video](https://img.shields.io/badge/YouTube-Ver%20demo-red?logo=youtube)](https://youtu.be/C1xbr_65SfM) |
+| **LatencyZero (TFM)** | Presentación completa del proyecto LatencyZero | [![Ver video](https://img.shields.io/badge/YouTube-Ver%20demo-red?logo=youtube)](https://youtu.be/w7stEvKkMgs) |
 | **HardVisionAI Demo** | Demo HardVisionAI en Streamlit | [![Ver video](https://img.shields.io/badge/YouTube-Ver%20demo-red?logo=youtube)](https://youtu.be/C1xbr_65SfM) |
 
 

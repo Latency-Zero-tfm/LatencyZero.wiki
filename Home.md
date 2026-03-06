@@ -8,6 +8,22 @@ Nuestra plataforma integra un potente **agente inteligente** alimentado por Inte
 
 **TFM del Máster de FP en Inteligencia Artificial y Big Data - CPIFP Alan Turing**
 
+## 📄 Presentación del Proyecto
+
+La presentación oficial del proyecto **LatencyZero**.
+
+📅 **Fecha:** lunes 9 de marzo de 2026
+
+📍 **Lugar:** Las exposiciones tendrán lugar en [Accenture](https://maps.app.goo.gl/E9HEBZgV5SaQmExNA) sita en C/ Pierre Laffitte, 6
+29590 Málaga.
+
+⏰ **Hora:** Grupo 4 (10:45h - 11:05h)
+
+
+Puedes acceder a la presentación completa aquí:
+
+[![Ver presentación](https://img.shields.io/badge/Ver%20Presentación-Canva-00C4CC?logo=canva&logoColor=white)](https://www.canva.com/design/DAHDGWDavmY/DADrNn2dg2WkCqi5nrw9NA/edit?utm_content=DAHDGWDavmY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## Justificación del proyecto
 
 En la actualidad, un ordenador de sobremesa es una herramienta imprescindible para muchas personas, tanto en el ámbito profesional y académico como en el entretenimiento. Sin embargo, aunque muchas personas necesitan un equipo adaptado a sus necesidades, no todas cuentan con los conocimientos técnicos necesarios para elegir los componentes adecuados, verificar su compatibilidad o realizar modificaciones con seguridad.
